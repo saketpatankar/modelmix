@@ -9,7 +9,7 @@ Two ways to use it:
 | **`web/index.html`** (open in any browser, phone friendly) | No | You already have answers in different chat apps. Paste them in, get one prompt that judges and merges. |
 | **`modelmix` CLI** | Yes (or a local model) | Fan one prompt out to many models in parallel, then judge and merge automatically. |
 
-Standard library only. Python 3.9+.
+Standard library only. Python 3.11+.
 
 ## Why blind?
 

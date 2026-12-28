@@ -7,7 +7,7 @@ name = "modelmix"
 version = "0.1.0"
 description = "Compare AI models on one task, blind-judge them, and merge the best parts."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 license = { text = "MIT" }
 keywords = ["llm", "evaluation", "multi-model", "judge", "cli"]
 dependencies = []
