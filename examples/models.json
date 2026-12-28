@@ -1,0 +1,10 @@
+{
+  "models": [
+    {"name": "claude", "kind": "anthropic", "model": "claude-sonnet-5-5", "api_key_env": "ANTHROPIC_API_KEY", "max_tokens": 4096},
+    {"name": "gpt", "kind": "openai", "model": "REPLACE_WITH_MODEL_ID", "api_key_env": "OPENAI_API_KEY"},
+    {"name": "gemini", "kind": "gemini", "model": "REPLACE_WITH_MODEL_ID", "api_key_env": "GEMINI_API_KEY"},
+    {"name": "local", "kind": "openai", "model": "REPLACE_WITH_LOCAL_MODEL", "base_url": "http://localhost:11434/v1"}
+  ],
+  "judge": "claude",
+  "merger": "claude"
+}

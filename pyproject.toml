@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modelmix"
+version = "0.1.0"
+description = "Compare AI models on one task, blind-judge them, and merge the best parts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["llm", "evaluation", "multi-model", "judge", "cli"]
+dependencies = []
+
+[project.scripts]
+modelmix = "modelmix.cli:main"
+
+[tool.setuptools]
+packages = ["modelmix"]
